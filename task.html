@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Анимация загрузки данных</title>
+  <link rel="stylesheet" href="task.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Курсы валют</h1>
+    <div id="loader" class="loader loader_active" role="status">
+      <span class="loader__spinner" aria-hidden="true"></span>
+      Загрузка курсов валют…
+    </div>
+    <p id="status" role="status" hidden></p>
+    <button type="button" id="retry" hidden>Повторить запрос</button>
+    <div id="items" aria-label="Курсы валют"></div>
+    <template id="rate-template">
+      <div class="item">
+        <span class="item__code"></span>
+        <span class="item__value"></span>
+        <span class="item__currency">руб.</span>
+      </div>
+    </template>
+  </main>
+  <script src="task.js"></script>
+</body>
+</html>
